@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=64"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,14 +7,14 @@ name = "hurricane-ghi-decay"
 version = "1.0.0"
 description = "Stochastic model of solar irradiance (GHI) decay during hurricanes (Ceferino, Lin & Xi, 2022)"
 readme = "README.md"
-license = {text = "MIT"}
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{name = "Luis Ceferino"}]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["numpy>=1.21"]
 keywords = ["solar irradiance", "GHI", "hurricanes", "tropical cyclones", "resilience", "risk"]
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: MIT License",
     "Topic :: Scientific/Engineering :: Atmospheric Science",
 ]
 

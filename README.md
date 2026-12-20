@@ -48,7 +48,7 @@ To run the examples, install the optional plotting dependency:
 pip install "hurricane-ghi-decay[examples] @ git+https://github.com/DisasterRiskAnalysisLab-UCBerkeley/ghi-hurricane-decay.git"
 ```
 
-Python 3.9 or later is required.
+Python 3.10 or later is required.
 
 ### Quick Start
 
