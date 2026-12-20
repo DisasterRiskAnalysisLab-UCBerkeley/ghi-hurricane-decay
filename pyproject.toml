@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hurricane-ghi-decay"
+version = "1.0.0"
+description = "Stochastic model of solar irradiance (GHI) decay during hurricanes (Ceferino, Lin & Xi, 2022)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Luis Ceferino"}]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.21"]
+keywords = ["solar irradiance", "GHI", "hurricanes", "tropical cyclones", "resilience", "risk"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Atmospheric Science",
+]
+
+[project.optional-dependencies]
+examples = ["matplotlib>=3.5"]
+test = ["pytest>=7"]
+
+[project.urls]
+Paper = "https://doi.org/10.1007/s00477-021-02154-2"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ghidecay = ["data/*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

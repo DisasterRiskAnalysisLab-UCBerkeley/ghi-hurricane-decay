@@ -1,0 +1,17 @@
+# Move this file to .github/workflows/tests.yml before pushing (runs the tests on GitHub).
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[test,examples]"
+      - run: pytest -q
+      - run: python examples/reproduce_fig5.py

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "hurricane-ghi-decay: stochastic model of solar irradiance decay during hurricanes"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/DisasterRiskAnalysisLab-UCBerkeley/ghi-hurricane-decay"
+authors:
+  - family-names: Ceferino
+    given-names: Luis
+    affiliation: "University of California, Berkeley"
+keywords:
+  - solar irradiance
+  - hurricanes
+  - tropical cyclones
+  - power system resilience
+preferred-citation:
+  type: article
+  title: "Stochastic modeling of solar irradiance during hurricanes"
+  authors:
+    - family-names: Ceferino
+      given-names: Luis
+    - family-names: Lin
+      given-names: Ning
+    - family-names: Xi
+      given-names: Dazhi
+  journal: "Stochastic Environmental Research and Risk Assessment"
+  volume: 36
+  start: 2681
+  end: 2693
+  year: 2022
+  doi: "10.1007/s00477-021-02154-2"
